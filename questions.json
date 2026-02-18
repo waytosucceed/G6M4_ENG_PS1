@@ -1,0 +1,488 @@
+{
+  "heading": "Homework",
+  "topics": [
+    {
+        "heading": "Sentences",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Identify the independent clause in this sentence:<br> \"After the storm passed, the sun came out.\"",
+    "options": [
+      { "text": "After the storm passed" },
+      { "text": "the sun came out" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which sentence is simple (not compound or complex)?",
+    "options": [
+      { "text": "Because the old car broke down, we had to call a tow truck." },
+      { "text": "The old car suddenly broke down on the highway." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the compound sentence:",
+    "options": [
+      { "text": "The dog barked loudly at the mailman." },
+      { "text": "The dog barked loudly, and the mailman quickly left." },
+      { "text": "When the dog barked loudly, the mailman quickly left." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Which sentence is not a compound sentence?",
+    "options": [
+      { "text": "The sun was shining, and the birds were singing." },
+      { "text": "The sun was shining, but the air was cold." },
+      { "text": "The sun was shining brightly in the blue sky." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blank with the correct conjunction:<br> \"We can go to the park, _____ we can stay home and watch a movie.\"",
+    "options": [
+      { "text": "and" },
+      { "text": "but" },
+      { "text": "or" }
+    ],
+    "answer": 2
+  }
+]
+
+         
+      },
+      {
+        "heading": "Types of sentences",
+        "questions": [
+  {
+    "questionNo": 6,
+    "question": "What type of sentence is this:<br> \"Wow, what a beautiful sunset!\"",
+    "options": [
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" },
+      { "text": "Interrogative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Identify the sentence type:<br> \"The cat sleeps on the windowsill.\"",
+    "options": [
+      { "text": "Interrogative" },
+      { "text": "Declarative" },
+      { "text": "Imperative" },
+      { "text": "Exclamatory" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following is an interrogative sentence?",
+    "options": [
+      { "text": "The movie starts at 8 PM." },
+      { "text": "What a beautiful day!" },
+      { "text": "Where did you put my keys?" },
+      { "text": "Turn off the lights before leaving." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Which of the following is an imperative sentence?",
+    "options": [
+      { "text": "The concert was amazing." },
+      { "text": "Do you prefer tea or coffee?" },
+      { "text": "Wow, what a surprise!" },
+      { "text": "Please be quiet in the library." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of the following is an exclamatory sentence?",
+    "options": [
+      { "text": "The dog barks at the mailman every day." },
+      { "text": "What an incredible goal that was!" },
+      { "text": "Do you know the way to the museum?" },
+      { "text": "Remember to brush your teeth before bed." }
+    ],
+    "answer": 1
+  }
+]
+
+      },
+      {
+        "heading": "Contraction",
+        "questions": [
+  {
+    "questionNo": 11,
+    "question": "What is the contraction for \"he would\"?",
+    "options": [
+      { "text": "He'd" },
+      { "text": "He'll" },
+      { "text": "He's" },
+      { "text": "Hed" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the correct contraction for \"we are not\"?",
+    "options": [
+      { "text": "We'ren't" },
+      { "text": "We're not" },
+      { "text": "We aren't" },
+      { "text": "Wearen't" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Which contraction represents \"she is\" and \"she has\"?",
+    "options": [
+      { "text": "She'll" },
+      { "text": "She'd" },
+      { "text": "She's" },
+      { "text": "Shes" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "\"Your\" is a contraction of \"you are.\"",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "\"I'm\" is the only contraction for a subject pronoun + \"am.\"",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  }
+]
+
+       
+      },
+      {
+        "heading": "Interjection",
+        "questions": [
+  {
+    "questionNo": 16,
+    "question": "Which type of interjection is used for greetings and responses?",
+    "options": [
+      { "text": "Cognitive" },
+      { "text": "Emotive" },
+      { "text": "Volitive" },
+      { "text": "Phatic" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": "Which interjection expresses praise after a performance?",
+    "options": [
+      { "text": "Bravo!" },
+      { "text": "Oops!" },
+      { "text": "Er…" },
+      { "text": "Shh!" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Which of the following is a primary interjection?",
+    "options": [
+      { "text": "Indeed!" },
+      { "text": "Goodness!" },
+      { "text": "Wow!" },
+      { "text": "Hello!" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Fill in the blank with the appropriate interjection.<br> “_____! That smell is horrible,” she said.",
+    "options": [
+      { "text": "Yay!" },
+      { "text": "Hello!" },
+      { "text": "Bravo!" },
+      { "text": "Ugh!" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank with the appropriate interjection.<br> “_____! Please pay attention to this rule,” the teacher said.",
+    "options": [
+      { "text": "Listen!" },
+      { "text": "Ugh!" },
+      { "text": "Alas!" },
+      { "text": "Uh-huh" }
+    ],
+    "answer": 0
+  }
+]
+
+          
+      },
+      {
+        "heading": "Theme",
+        "questions": [
+  {
+    "questionNo": 21,
+    "question": "Match the quotation with an appropriate theme:<br> \"Alone we can do so little; together we can do so much.\"",
+    "options": [
+      { "text": "Teamwork" },
+      { "text": "Success" },
+      { "text": "Independence" },
+      { "text": "Adventure" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "Match the quotation with an appropriate theme:<br> \"The journey of a thousand miles begins with one step.\"",
+    "options": [
+      { "text": "Adventure" },
+      { "text": "Patience" },
+      { "text": "Perseverance" },
+      { "text": "Kindness" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "Match the quotation with an appropriate theme:<br> \"Life is what happens when you’re busy making other plans.\"",
+    "options": [
+      { "text": "Kindness" },
+      { "text": "Acceptance" },
+      { "text": "Friendship" },
+      { "text": "Success" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "If a story explores the bond between siblings, which of the following could be the theme?",
+    "options": [
+      { "text": "Friendship" },
+      { "text": "Loyalty" },
+      { "text": "Family" },
+      { "text": "Success" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "In a story where the main character is taught the importance of partnership and unity, what is the theme?",
+    "options": [
+      { "text": "Teamwork" },
+      { "text": "Fear" },
+      { "text": "Love" },
+      { "text": "Freedom" }
+    ],
+    "answer": 0
+  }
+]
+
+             
+      },
+      {
+        "heading": "Transition with conjunctive adverbs",
+        "questions": [
+  {
+    "questionNo": 26,
+    "question": "Which word is not a conjunctive adverb?",
+    "options": [
+      { "text": "moreover" },
+      { "text": "likewise" },
+      { "text": "quickly" },
+      { "text": "nevertheless" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": "Which sentence is punctuated correctly with respect to the conjunctive adverb?",
+    "options": [
+      { "text": "She was tired, however she finished her work." },
+      { "text": "She was tired; however, she finished her work." },
+      { "text": "She was tired however, she finished her work." },
+      { "text": "She was tired however she finished her work." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 28,
+    "question": "What does \"meanwhile\" show?",
+    "options": [
+      { "text": "Cause and effect" },
+      { "text": "Contrast" },
+      { "text": "Time sequence" },
+      { "text": "Addition" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 29,
+    "question": "Find the error:<br> \"The team lost the game, nevertheless they celebrated their effort.\"",
+    "options": [
+      { "text": "Missing semicolon before \"nevertheless\"" },
+      { "text": "Missing comma after \"nevertheless\"" },
+      { "text": "Wrong conjunctive adverb" },
+      { "text": "No error" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": "Find the error:<br> \"She finished her homework however she forgot to submit it.\"",
+    "options": [
+      { "text": "Missing semicolon before \"however\"" },
+      { "text": "Missing a full stop after \"however\"" },
+      { "text": "Wrong conjunctive adverb" },
+      { "text": "No error" }
+    ],
+    "answer": 0
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Facts and Opinions",
+        "questions": [
+  {
+    "questionNo": 31,
+    "question": "Which is an opinion about books?",
+    "options": [
+      { "text": "Books can be made from paper, cloth, or leather." },
+      { "text": "Reading fiction is better than reading non-fiction." },
+      { "text": "Some books are written in multiple languages." },
+      { "text": "Libraries store thousands of books for readers." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": "Which of these is a fact about the weather?",
+    "options": [
+      { "text": "Thunderstorms are more exciting than sunny days." },
+      { "text": "Snowfall is the most beautiful form of weather." },
+      { "text": "Everyone should love rainy weather." },
+      { "text": "Weather is caused by changes in the Earth's atmosphere." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 33,
+    "question": "Which statement is a fact about food?",
+    "options": [
+      { "text": "Fruits are a healthy source of vitamins." },
+      { "text": "Pizza is the most delicious food in the world." },
+      { "text": "Spicy food tastes better than sweet food." },
+      { "text": "Vegetables should be eaten every day." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 34,
+    "question": "What is a fact about transportation?",
+    "options": [
+      { "text": "Trains are more enjoyable to travel on than cars." },
+      { "text": "Bicycles are the best mode of transport for short distances." },
+      { "text": "Aeroplanes fly faster than cars travel on roads." },
+      { "text": "Cars are the most common form of transportation." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 35,
+    "question": "Which is an opinion about forests?",
+    "options": [
+      { "text": "Forests are home to many different species of plants and animals." },
+      { "text": "Forests are the most peaceful places on Earth." },
+      { "text": "Some forests are called rainforests because they receive heavy rainfall." },
+      { "text": "Forests play a key role in balancing the Earth's oxygen levels." }
+    ],
+    "answer": 1
+  }
+]
+            
+      },
+      {
+        "heading": "Word meanings and Idioms",
+        "questions": [
+  {
+    "questionNo": 36,
+    "question": "Which situation best matches “make two ends meet”?",
+    "options": [
+      { "text": "Buying a luxury car" },
+      { "text": "Saving a lot of money" },
+      { "text": "Struggling to pay basic bills" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 37,
+    "question": "Which sentence correctly uses the word hurriedly?",
+    "options": [
+      { "text": "She hurriedly slept after dinner." },
+      { "text": "He hurriedly enjoyed the movie." },
+      { "text": "She hurriedly packed her bag to catch the bus." },
+      { "text": "The park hurriedly looked beautiful." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 38,
+    "question": "What does “stench” refer to?",
+    "options": [
+      { "text": "A soft sound" },
+      { "text": "A pleasant fragrance" },
+      { "text": "A strong, unpleasant smell" },
+      { "text": "A bright colour" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 39,
+    "question": "Which sentence correctly uses the word “muddled”?",
+    "options": [
+      { "text": "The room was muddled with beautiful decorations." },
+      { "text": "Her thoughts were muddled after hearing so much advice." },
+      { "text": "He felt muddled because he was very happy." },
+      { "text": "The sky looked muddled with stars." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 40,
+    "question": "A city opening new art galleries, music schools, and libraries after many years is an example of a:",
+    "options": [
+      { "text": "Conflict" },
+      { "text": "Disaster" },
+      { "text": "Renaissance" },
+      { "text": "Tradition" }
+    ],
+    "answer": 2
+  }
+]
+
+            
+      }
+  ]
+}
